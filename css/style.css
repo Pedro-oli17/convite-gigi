@@ -1,0 +1,154 @@
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* CORPO DA PÁGINA */
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #100b18, #21132e, #120d1b);
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* DECORAÇÕES */
+body::before {
+    content: "🦇  🍬";
+    position: fixed;
+    top: 35px;
+    left: 35px;
+    font-size: 30px;
+    opacity: 0.8;
+    pointer-events: none;
+}
+
+body::after {
+    content: "🍭  🦇";
+    position: fixed;
+    bottom: 35px;
+    right: 35px;
+    font-size: 30px;
+    opacity: 0.8;
+    pointer-events: none;
+}
+
+/* CARTÃO PRINCIPAL */
+.container {
+    background: linear-gradient(145deg, #281a38, #1d1429);
+
+    padding: 55px 35px;
+    border-radius: 22px;
+
+    text-align: center;
+
+    width: 90%;
+    max-width: 450px;
+
+    border: 1px solid #53366e;
+
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.5);
+
+    position: relative;
+    z-index: 1;
+}
+
+/* TÍTULO */
+h1 {
+    color: #e4c9ff;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+/* TEXTOS */
+p {
+    color: #c5b5d6;
+    font-size: 17px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+/* BOTÕES */
+.botoes {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* BOTÃO PRINCIPAL */
+.botao {
+    display: inline-block;
+
+    background: #8654b5;
+    color: #ffffff;
+
+    text-decoration: none;
+
+    padding: 15px 28px;
+    border-radius: 12px;
+
+    font-weight: bold;
+    font-size: 16px;
+
+    border: none;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background: #a16bd1;
+    transform: translateY(-3px);
+
+    box-shadow: 0 5px 20px rgba(161, 107, 209, 0.3);
+}
+
+/* BOTÃO NÃO */
+.botao-nao {
+    background: #51445e;
+}
+
+.botao-nao:hover {
+    background: #695779;
+}
+
+/* MENSAGEM DA RESPOSTA */
+#mensagem {
+    margin-top: 25px;
+    color: #e4c9ff;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* AJUSTES PARA CELULAR */
+@media (max-width: 480px) {
+
+    .container {
+        padding: 40px 22px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    body::before {
+        top: 15px;
+        left: 15px;
+        font-size: 23px;
+    }
+
+    body::after {
+        bottom: 15px;
+        right: 15px;
+        font-size: 23px;
+    }
+}
